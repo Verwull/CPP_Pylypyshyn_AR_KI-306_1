@@ -1,0 +1,8 @@
+Music is playing
+Volume increased: 6
+Volume increased: 7
+Next track selected
+Battery level: 79
+Music is paused
+Volume decreased: 6
+Music is stopped
