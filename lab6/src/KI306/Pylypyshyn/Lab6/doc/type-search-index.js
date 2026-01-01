@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"lab6.src.KI306.Pylypyshyn.Lab6","l":"Garden"},{"p":"lab6.src.KI306.Pylypyshyn.Lab6","l":"House"},{"p":"lab6.src.KI306.Pylypyshyn.Lab6","l":"LandPlot"},{"p":"lab6.src.KI306.Pylypyshyn.Lab6","l":"LandPlotApp"},{"p":"lab6.src.KI306.Pylypyshyn.Lab6","l":"PlotItem"}];updateSearchResults();
