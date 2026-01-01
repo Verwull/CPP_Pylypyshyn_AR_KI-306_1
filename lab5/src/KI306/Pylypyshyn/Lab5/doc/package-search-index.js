@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"lab5.src.KI306.Pylypyshyn.Lab5"}];updateSearchResults();

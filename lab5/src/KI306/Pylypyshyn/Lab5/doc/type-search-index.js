@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"lab5.src.KI306.Pylypyshyn.Lab5","l":"CalcWFio"},{"p":"lab5.src.KI306.Pylypyshyn.Lab5","l":"Equations"},{"p":"lab5.src.KI306.Pylypyshyn.Lab5","l":"FioApp"}];updateSearchResults();
