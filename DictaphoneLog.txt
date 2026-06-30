@@ -1,0 +1,11 @@
+Device powered ON
+Recording started
+Power: true
+Battery: 99
+Recording: true
+Recording stopped
+Battery fully charged
+Power: true
+Battery: 100
+Recording: false
+Device powered OFF
